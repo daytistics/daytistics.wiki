@@ -1,4 +1,4 @@
-#### Prerequisites  
+## Prerequisites  
 - **Complete Installation** of the Project  
 - **Google Cloud Account** (for Google OAuth)  
 - **Apple Business Connect Account** (for Apple OAuth)  
