@@ -1,3 +1,1 @@
-The purpose of this wiki is to guide new contributors in getting started with our project. While it prioritizes functionality over aesthetics, it contains everything you need to make meaningful contributions.  
-
-Let’s dive in! 🚀
+This wiki serves as documentation to ensure a smooth development process for all contributors. But in order to develop, you need a functioning development environment. Let's set it up!
