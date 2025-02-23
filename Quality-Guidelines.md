@@ -24,12 +24,30 @@ make analyze-supabase
 > Due to our low automatic test coverage, we are currently forced to rely heavily on manual testing. We structure the app into different sections. With a single pull request, only the changed sections need to be checked, before a release, all of them.
 
 ### Conversations
+- [ ] Users can send messages **without** a previous conversation context
+- [ ] Users can send messages **with** a previous conversation context
+- [ ] Users can view their conversations using the corresponding modal
+- [ ] User can delete conversations
+
 
 ### Details
+- [ ] Users can open the details view without any issues
+- [ ] Users can create activities
+- [ ] Users can edit activities
+- [ ] Users can delete activities
+- [ ] Users can rate their wellbeing
 
 ### Authentication
+- [ ] Users can login as guest
+- [ ] Users can login via Apple
+- [ ] Users can login via Google
 
 ### Profile
+- [ ] Users can update each settings field
+- [ ] Users can logout
+- [ ] The redirects are working
+- [ ] Users can delete their accounts
+- [ ] Users can request a data export
 
 ## Automated Testing
 
