@@ -68,3 +68,6 @@ make test-flutter
 # Run tests for the Supabase functions backend
 make test-supabase
 ```
+
+>[!TIP]
+> Using the `make all` command, you can run the whole qa pipeline at once.
