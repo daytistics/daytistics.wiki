@@ -28,6 +28,7 @@ make analyze-supabase
 - [ ] Users can send messages **with** a previous conversation context
 - [ ] Users can view their conversations using the corresponding modal
 - [ ] User can delete conversations
+- [ ] When the user sends his first message, he's asked if he wants to enable conversation analytics.
 
 
 ### Details
@@ -39,8 +40,9 @@ make analyze-supabase
 
 ### Authentication
 - [ ] Users can login as guest
-- [ ] Users can login via Apple
-- [ ] Users can login via Google
+- [ ] Users can login via Apple (Apple only)
+- [ ] Users can login via Google (Google only)
+- [ ] After the first authentication, the onboarding is shown
 
 ### Profile
 - [ ] Users can update each settings field
@@ -52,7 +54,7 @@ make analyze-supabase
 ## Automated Testing
 
 > [!IMPORTANT] 
-> Running the tests without a running Edge Function instance may result in errors.
+> Running the tests without a running Edge Function instance may result in errors. You can run the functions using the `make run-functions` command.
 
 ```shell
 # Run all tests
@@ -68,6 +70,3 @@ make test-flutter
 # Run tests for the Supabase functions backend
 make test-supabase
 ```
-
->[!TIP]
-> Using the `make all` command, you can run the whole qa pipeline at once.
