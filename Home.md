@@ -12,4 +12,7 @@ This wiki serves as documentation to ensure a smooth development process for all
 git clone git@github.com:daytistics/daytistics.git
 ```
 
-_More Soon_
+## Install Dependencies
+```sh
+cd daytistics/daytistics && flutter pub get
+```
