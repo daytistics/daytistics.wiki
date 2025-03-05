@@ -1,4 +1,9 @@
-## Conversations
+We use PostHog feature flags to update settings at runtime without redeploying and to roll out features gradually. This page displays the JSON payloads of each feature flag. If you want to work on features that involve feature flags, you need to recreate them on your instance.
+
+> [!NOTE]
+> If you want to format your JSON to fit into one line, you can use [this JSON formatter](https://www.text-utils.com/json-formatter/).
+
+## `conversations`
 
 ```jsonc
 {
